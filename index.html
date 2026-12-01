@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>-30 % auf den Mitgliedsbeitrag · Almdorfverein Königsleiten</title>
+<meta name="description" content="Neumitglieder zahlen im ersten Jahr 30 % weniger: 24,50 € statt 35 €. Jetzt Mitglied im Almdorfverein Königsleiten werden.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#dc9229;      /* Hauptfarbe almdorfverein.at */
+    --orange-dark:#b4761e; /* Hover */
+    --orange-deep:#9f681a;
+    --ink:#333;
+    --muted:#777;
+    --line:#e5e5e5;
+    --paper:#fcfcfc;
+    --white:#fff;
+    --radius:4px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Source Sans 3","Source Sans Pro",sans-serif;color:var(--ink);background:var(--white);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--orange)}
+  .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+
+  /* Top-Bar wie auf der Website: weiß, Logo links */
+  header{background:var(--white);border-bottom:3px solid var(--orange);position:sticky;top:0;z-index:10}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  header img{height:46px;width:auto}
+  .btn{display:inline-block;background:var(--orange);color:var(--white);text-decoration:none;font-weight:700;letter-spacing:.02em;padding:14px 28px;border-radius:var(--radius);transition:background .2s,transform .2s;border:0;cursor:pointer;font-size:1rem;text-align:center}
+  .btn:hover{background:var(--orange-dark)}
+  .btn:active{transform:translateY(1px)}
+  .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .btn-sm{padding:10px 18px;font-size:.9rem}
+  .btn-ghost{background:transparent;border:2px solid var(--white)}
+  .btn-ghost:hover{background:var(--white);color:var(--orange-deep)}
+
+  /* Hero */
+  .hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;color:var(--white);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:url("assets/koenigsleiten_sommer_s1.jpg") center/cover no-repeat;transform:scale(1.04)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.1) 100%)}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:center;padding:80px 0}
+  .eyebrow{display:inline-block;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;background:var(--orange);padding:6px 12px;border-radius:var(--radius);margin-bottom:20px}
+  .hero h1{font-weight:900;font-size:clamp(2.2rem,5.4vw,4rem);line-height:1.05;margin-bottom:18px}
+  .hero p.lead{font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:300;max-width:32ch;margin-bottom:30px}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+
+  .badge{justify-self:center;width:clamp(200px,26vw,300px);aspect-ratio:1;border-radius:50%;background:var(--orange);display:grid;place-content:center;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35);border:6px solid rgba(255,255,255,.9);transform:rotate(-8deg)}
+  .badge strong{display:block;font-size:clamp(3.6rem,8vw,6rem);font-weight:900;line-height:.9}
+  .badge span{font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(.75rem,1.2vw,.95rem)}
+
+  /* Sektionen */
+  section{padding:90px 0}
+  .kicker{color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;margin-bottom:10px}
+  h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700;line-height:1.15;margin-bottom:18px}
+  .center{text-align:center}
+  .center p.sub{max-width:60ch;margin:0 auto;color:var(--muted)}
+
+  /* Preis */
+  .price{background:var(--paper);border-bottom:1px solid var(--line)}
+  .price-card{margin:44px auto 0;max-width:720px;background:var(--white);border:1px solid var(--line);border-top:6px solid var(--orange);border-radius:var(--radius);display:grid;grid-template-columns:1fr 1fr;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+  .price-card > div{padding:36px 30px;text-align:center}
+  .price-card .old{border-right:1px solid var(--line);color:var(--muted)}
+  .price-card .label{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:8px}
+  .price-card .old .num{font-size:2.6rem;font-weight:300;text-decoration:line-through;text-decoration-color:var(--orange);text-decoration-thickness:3px}
+  .price-card .new .num{font-size:3.6rem;font-weight:900;color:var(--orange);line-height:1.1}
+  .price-card .new .label{color:var(--orange)}
+  .price-card small{display:block;margin-top:6px;font-size:.9rem;color:var(--muted)}
+  .price .note{margin-top:22px;font-size:.92rem;color:var(--muted)}
+
+  /* Drei Säulen (Texte von almdorfverein.at) */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+  .pillar{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white);display:flex;flex-direction:column}
+  .pillar .img{aspect-ratio:16/9;background-size:cover;background-position:center}
+  .pillar .body{padding:26px 24px 30px}
+  .pillar h3{font-size:1.35rem;margin-bottom:10px}
+  .pillar h3 em{font-style:normal;color:var(--orange)}
+  .pillar p{color:#555;font-size:1rem}
+
+  /* Ablauf */
+  .steps-sec{background:var(--orange);color:var(--white)}
+  .steps-sec .kicker{color:rgba(255,255,255,.85)}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px;counter-reset:s}
+  .steps li{counter-increment:s;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:30px 26px}
+  .steps li::before{content:counter(s);display:grid;place-content:center;width:46px;height:46px;border-radius:50%;background:var(--white);color:var(--orange-deep);font-weight:900;font-size:1.3rem;margin-bottom:16px}
+  .steps h3{font-size:1.2rem;margin-bottom:6px}
+  .steps p{font-size:1rem;opacity:.95}
+
+  /* Schluss-CTA */
+  .final{position:relative;color:var(--white);text-align:center;overflow:hidden}
+  .final::before{content:"";position:absolute;inset:0;background:url("assets/koenigsleiten_winter_s2.jpg") center/cover}
+  .final::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+  .final .wrap{position:relative;z-index:1}
+  .final p{max-width:52ch;margin:0 auto 30px;font-weight:300;font-size:1.15rem}
+
+  footer{background:#222;color:#bbb;padding:44px 0;font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+  footer img{height:34px;width:auto}
+  footer a{color:#ddd;text-decoration:none}
+  footer a:hover{color:var(--orange)}
+  footer nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  /* Mobile Sticky-CTA */
+  .sticky-cta{display:none}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;text-align:left;padding:56px 0 70px}
+    .badge{justify-self:start;order:-1;width:150px;border-width:4px}
+    .badge strong{font-size:3rem}
+    .pillars,.steps{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+  @media (max-width:560px){
+    body{font-size:17px}
+    header img{height:36px}
+    header .btn-sm{display:none}
+    .price-card{grid-template-columns:1fr}
+    .price-card .old{border-right:0;border-bottom:1px solid var(--line)}
+    .hero .ctas .btn{width:100%}
+    .sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+    footer{padding-bottom:100px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="https://www.almdorfverein.at/" aria-label="Almdorfverein Königsleiten Startseite"><img src="assets/logo_almdorfverein_4c.png" alt="Almdorfverein Königsleiten"></a>
+    <a class="btn btn-sm" href="https://www.almdorfverein.at/mitglied-werden/">Jetzt Mitglied werden</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Aktion für Neumitglieder</span>
+        <h1 id="hero-title">Mitglied werden und 30&nbsp;% sparen.</h1>
+        <p class="lead">Im ersten Jahr zahlen Sie 24,50&nbsp;€ statt 35&nbsp;€ Mitgliedsbeitrag.</p>
+        <div class="ctas">
+          <a class="btn" href="https://www.almdorfverein.at/mitglied-werden/">Beitrittserklärung ausfüllen</a>
+          <a class="btn btn-ghost" href="#verein">Was der Verein macht</a>
+        </div>
+      </div>
+      <div class="badge" aria-hidden="true"><div><strong>-30%</strong><span>im ersten Jahr</span></div></div>
+    </div>
+  </section>
+
+  <section class="price" aria-labelledby="price-title">
+    <div class="wrap center">
+      <p class="kicker">Ihr Beitrag</p>
+      <h2 id="price-title">Das erste Jahr kostet Sie 10,50&nbsp;€ weniger</h2>
+      <p class="sub">Der Mitgliedsbeitrag wird jeweils zu Beginn des Kalenderjahres per SEPA-Lastschrift eingezogen.</p>
+      <div class="price-card">
+        <div class="old">
+          <div class="label">Regulär</div>
+          <div class="num">35,00&nbsp;€</div>
+          <small>pro Jahr</small>
+        </div>
+        <div class="new">
+          <div class="label">Erstes Jahr</div>
+          <div class="num">24,50&nbsp;€</div>
+          <small>für Neumitglieder</small>
+        </div>
+      </div>
+      <p class="note">Ab dem zweiten Jahr gilt der reguläre Beitrag von 35&nbsp;€.</p>
+    </div>
+  </section>
+
+  <section id="verein" aria-labelledby="verein-title">
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker">Der Almdorfverein Königsleiten</p>
+        <h2 id="verein-title">Wir informieren, fördern und gestalten</h2>
+        <p class="sub">Der Verein vertritt Grund- und Immobilienbesitzer, Dauermieter und Vermieter in Königsleiten.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="img" style="background-image:url('assets/koenigsleiten_stausee_s1.jpg')" role="img" aria-label="Stausee bei Königsleiten"></div>
+          <div class="body">
+            <h3>Wir <em>informieren</em></h3>
+            <p>Gemeinsam mit lokalen Rechtsanwälten, Steuerberatern und der Gemeinde Wald zu Kauf, Verkauf und Übertragung Ihrer Immobilie. Dazu Planungen und Beschlüsse der Gemeinde, etwa zur Ortsentwicklung und zum Fremdenverkehr.</p>
+          </div>
+        </article>
+        <article class="pillar">
+          <div class="img" style="background-image:url('assets/koenigsleiten_winter2_s1.jpg')" role="img" aria-label="Königsleiten im Winter"></div>
+          <div class="body">
+            <h3>Wir <em>fördern</em></h3>
+            <p>Ihre Interessen als Eigentümer oder Vermieter gegenüber der Gemeinde Wald, der Region Oberpinzgau und dem Land Salzburg. Außerdem unterstützt der Verein Feuerwehr, Bergwacht und Rettungsdienst finanziell.</p>
+          </div>
+        </article>
+        <article class="pillar">
+          <div class="img" style="background-image:url('assets/koenigsleiten_sommer_s1.jpg')" role="img" aria-label="Königsleiten im Sommer"></div>
+          <div class="body">
+            <h3>Wir <em>gestalten</em></h3>
+            <p>Kultur, Brauchtum und Veranstaltungen in Wald-Königsleiten und im Oberen Pinzgau. Als Mitglied reden Sie mit, wenn es um die Zukunft des Ortes geht.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-sec" aria-labelledby="steps-title">
+    <div class="wrap center">
+      <p class="kicker">So einfach geht's</p>
+      <h2 id="steps-title">In drei Schritten Mitglied</h2>
+      <ol class="steps">
+        <li><h3>Formular ausfüllen</h3><p>Die Beitrittserklärung auf almdorfverein.at dauert nur ein paar Minuten.</p></li>
+        <li><h3>Lastschrift erteilen</h3><p>Sie erteilen ein SEPA-Mandat. Im ersten Jahr werden 24,50&nbsp;€ abgebucht.</p></li>
+        <li><h3>Dabei sein</h3><p>Sie bekommen den Newsletter und Einladungen zu den Terminen des Vereins.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-title">
+    <div class="wrap">
+      <h2 id="final-title">Jetzt beitreten und 30&nbsp;% sparen</h2>
+      <p>Die Aktion gilt für alle, die neu in den Almdorfverein Königsleiten eintreten.</p>
+      <a class="btn" href="https://www.almdorfverein.at/mitglied-werden/">Zur Beitrittserklärung</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo_schriftzug_invert_4c.png" alt="Almdorfverein Königsleiten">
+    <nav aria-label="Footer">
+      <a href="https://www.almdorfverein.at/">Website</a>
+      <a href="https://www.almdorfverein.at/kontakt/">Kontakt</a>
+      <a href="https://www.almdorfverein.at/impressum/">Impressum</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="btn sticky-cta" href="https://www.almdorfverein.at/mitglied-werden/">-30&nbsp;% sichern: Jetzt beitreten</a>
+
+</body>
+</html>
